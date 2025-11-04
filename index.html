@@ -1,0 +1,256 @@
+><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal </title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+      html { scroll-behavior: smooth; }
+      .fade-in { opacity: 0; transform: translateY(25px); animation: fadeIn 1.2s ease forwards;}
+      @keyframes fadeIn { to { opacity: 1; transform: translateY(0);} }
+      .tarjeta-interactiva {
+        background: #fff;
+        border-radius: 10px;
+        padding: 8px 20px;
+        margin: 9px;
+        color: #bc4ba2;
+        transition: transform 0.2s, box-shadow 0.2s, background 0.2s, color 0.2s;
+        box-shadow: 0 2px 10px #8ecae632;
+        display: inline-block;
+        cursor: pointer;
+      }
+      .tarjeta-interactiva:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 24px #8ecae670;
+        background: #f7b2d9;
+        color: #fff;
+      }
+      .toggleBtn {
+        background:#bc4ba2;
+        color:#fff;
+        border:none;
+        border-radius:6px;
+        padding:4px 12px;
+        cursor:pointer;
+        margin-bottom: 10px;
+        margin-top: 5px;
+      }
+    </style>
+</head>
+<body>
+    <header class="header fade-in">
+        <h1 class="titulo">BIENVENIDO A MI PÁGINA PERSONAL</h1>
+        <button id="fondoBtn" style="margin-top:10px;padding:8px 15px;background:#8ecae6;color:#fff;border:none;border-radius:7px;cursor:pointer;">
+            Cambiar Fondo
+        </button>
+    </header>
+    <nav class="nav fade-in">
+        <ul class="barra">
+            <li class="menu"><a href="#sobremi">Sobre Mi</a></li>
+            <li class="menu"><a href="#intereses">Mis Intereses</a></li>
+            <li class="menu"><a href="#series">Mis Peliculas Favoritas y Series</a></li>
+            <li class="menu"><a href="#historia-pilotos">Historia de Pilotos</a></li>
+            <li class="menu"><a href="#formula1">Formula 1 y Pilotos Favoritos</a></li>
+            <li class="menu"><a href="#comida">Comida Favorita</a></li>
+            <li class="menu"><a href="#artistas">Artistas Favoritos</a></li>
+            <li class="menu"><a href="#peliculas">Películas</a></li>
+            <li class="menu"><a href="#musica">Mi Música Favorita</a></li>
+            <li class="menu"><a href="#amigos">Amigos y Recuerdos</a></li>
+            <li class="menu"><a href="#galeria">Galería</a></li>
+            <li class="menu"><a href="#contactos">Contactos</a></li>
+        </ul>
+    </nav>
+    
+    <section id="sobremi" class="somi fade-in">
+        <h1 class="titulo">SOBRE MI</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <article class="section_left">
+            <p>
+                Hola, soy Samia Cabascango, tengo 18 años 
+                y estoy en tercero de Bachillerato 
+                en la especialidad de Programación de Software 
+                en la Unidad Educativa Cayambe. 
+                Me gusta pasar tiempo con mis amigos y también con mi gato.
+                Mis pasatiempos favoritos son ver los fines de semana la Fórmula 1,
+                trabajar, pasar tiempo con mi gato llamado Helios.
+            </p>
+        </article>
+        <article class="section_right">
+            <img class="im1" src="galeria/imagenes/yo.jpeg" alt="Foto personal">
+        </article>
+    </section>
+    <section id="intereses" class="inte fade-in">
+        <h1 class="titulo">MIS INTERESES</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <article class="section_intereses">
+            <ul>
+                <li class="tarjeta-interactiva">Fórmula 1</li>
+                <li class="tarjeta-interactiva">Escuchar Podcast</li>
+                <li class="tarjeta-interactiva">Escuchar música</li>
+                <li class="tarjeta-interactiva">Ver películas</li>
+                <li class="tarjeta-interactiva">Ver documentales</li>
+            </ul>
+        </article>
+        <article class="section_galeria">
+            <img class="im1" src="galeria/imagenes/imagen-documental.jpg" alt="Ver documentales">
+            <img class="im1" src="galeria/imagenes/peli3.webp" alt="Película favorita">
+            <img class="im1" src="galeria/imagenes/girls.webp" alt="Fórmula 1">
+            <img class="im1" src="galeria/imagenes/noche.jpeg" alt="Amigas">
+        </article>
+    </section>
+    <section id="series" class="series fade-in">
+        <h1 class="titulo">MIS PELÍCULAS FAVORITAS Y SERIES</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <div class="imgseries">
+            <img src="galeria/harry.jpeg" alt="Película o serie favorita 1">
+            <img src="galeria/viaje a agarta.jpeg" alt="Película o serie favorita 2">
+            <img src="el principito.jpeg" alt="Película o serie favorita 3">
+            <img src="galeria/soul.jpeg" alt="Película o serie favorita 4">
+            <img src="galeria/hoss.jpeg" alt="Película o serie favorita 5">
+        </div>
+    </section>
+    <section id="historia-pilotos" class="historia-pilotos fade-in">
+        <h1 class="titulo">HISTORIA DE PILOTOS</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <p>
+            Desde pequeña, he sentido admiración por los grandes pilotos de la Fórmula 1. Su esfuerzo, talento y pasión me inspiran. Entre mis pilotos favoritos destacan Fernando Alonso. Ayrton Senna, Checo Perez, Max Verstappen y Franco Colapinto quienes han dejado una huella imborrable en la historia de este deporte. Cada uno de ellos tiene una historia personal de superación que los ha convertido en leyendas.
+        </p>
+    </section>
+    <section id="formula1" class="f1-pilotos fade-in">
+        <h1 class="titulo">FORMULA 1 Y PILOTOS FAVORITOS</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <ul>
+            <li class="tarjeta-interactiva">Ayrton Senna</li>
+            <li class="tarjeta-interactiva">Franco Colapinto</li>
+            <li class="tarjeta-interactiva">Checo Perez</li>
+            <li class="tarjeta-interactiva">Max Verstappen</li>
+        </ul>
+        <div class="imgseries">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPP0uWuHsnXfd2mkRWQQhPtHEVSSl8ix-5OQ&s" alt="Piloto favorito 1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtcVPFrBRrg_CjbueBDa0Iw7gVVG-8Fi995w&s" alt="Piloto favorito 2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROW7osN9woL7zC-xGEpxaKWknbHsykcBBqig&s" alt="Piloto favorito 3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy3K54lMtMVo15avGIEHuY_K5BChnkTK6PSg&s" alt="Piloto favorito 4">
+        </div>
+    </section>
+    <section id="comida" class="comida fade-in">
+        <h1 class="titulo">COMIDA FAVORITA</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <ul>
+            <li class="tarjeta-interactiva">Pizza</li>
+            <li class="tarjeta-interactiva">Yapingachos</li>
+            <li class="tarjeta-interactiva">Ceviche</li>
+            <li class="tarjeta-interactiva">Encebollado</li> 
+        <p>Me encanta descubrir y disfrutar tanto comida tradicional ecuatoriana como internacional, ¡especialmente cuando la comparto con mi familia y amigos!</p>
+        <img src="galeria/encebollado.jpeg" class="im1" alt="Comida favorita">
+        <img src="galeria/pizza.jpeg" class="im1" alt="Comida tradicional">
+<div id="sfcsljn7fr6lrfheksg8y93wbumza7arkq4"></div><script type="text/javascript" src="https://counter1.optistats.ovh/private/counter.js?c=sljn7fr6lrfheksg8y93wbumza7arkq4&down=async" async></script><noscript><a href="https://www.contadorvisitasgratis.com" title="contador de paginas web"><img src="https://counter1.optistats.ovh/private/contadorvisitasgratis.php?c=sljn7fr6lrfheksg8y93wbumza7arkq4" border="0" title="contador de paginas web" alt="contador de paginas web"></a></noscript>
+    </section>
+    <section id="artistas" class="artistas fade-in">
+        <h1 class="titulo">ARTISTAS FAVORITOS</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <ul>
+            <li class="tarjeta-interactiva">Twice</li>
+            <li class="tarjeta-interactiva">Lolabum</li>
+            <li class="tarjeta-interactiva">The Weeknd</li>
+            <li class="tarjeta-interactiva">The Marias</li>
+        </ul>
+        <img src="galeria/art.4.jpeg" class="im1" alt="Twice">
+         <img src="galeria/art.3.jpeg" class="im1" alt="Lolabum">
+        <img src="galeria/art.2.jpeg" class="im1" alt="The Weeknd">
+        <img src="galeria/art.1.jpeg" class="im1" alt="The Marias">
+    </section>
+     <section id="musica" class="musica fade-in">
+        <h1 class="titulo">MÚSICA FAVORITA</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <iframe width="740" height="416" src="https://www.youtube.com/embed/wg41GeB6QbE&list=RDwg41GeB6QbE&start_radio=1" title="I Wonder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </section>
+    <section id="amigos" class="amigos fade-in">
+        <h1 class="titulo">AMIGOS Y RECUERDOS</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <p>
+            Los mejores momentos de mi vida han sido compartidos con mis amigos. 
+            Aquí algunos recuerdos especiales:
+        </p>
+        <div class="imagenes">
+            <img src="galeria/imagenes/1.jpeg" alt="Con amigos 1" class="im1">
+            <img src="galeria/imagenes/cayambe.jpeg" alt="Con amigos 2" class="im1">
+        </div>
+        <ul>
+            <li class="tarjeta-interactiva">Dia de limpieza</li>
+            <li class="tarjeta-interactiva">Nevado Cyambe</li>
+        </ul>
+    </section>
+    <section id="galeria" class="gal fade-in">
+        <h1 class="titulo">GALERÍA</h1>
+        <button class="toggleBtn">Mostrar/Ocultar</button>
+        <div class="imagenes">
+            <img src="galeria/imagenes/franqui.jpeg" alt="Foto familiar" class="im1">
+            <img src="galeria/imagenes/pikachu.jpeg" alt="Foto con mamá" class="im1">
+            <img src="galeria/imagenes/mimi.jpeg" alt="Mi gato Helios" class="im1">
+             <img src="galeria/imagenes/momito.jpeg" alt="Mi gato Helios" class="im1">
+              <img src="galeria/imagenes/loba.jpeg" alt="Mi gato Helios" class="im1">
+               <img src="galeria/imagenes/perro.jpeg" alt="Mi gato Helios" class="im1">
+        </div>
+    </section>
+    <footer id="contactos" class="con fade-in">
+        <p>APELLIDOS: CABASCANGO CHICAIZA</p>
+        <p>NOMBRES: SAMI CORINA</p>
+        <p>CURSO: TERCERO "A"</p>
+        <p>ESPECIALIDAD: PROGRAMACION DE SOFTWARE</p>
+        <p>E-MAIL: mia00ami@gmail.com </p>
+        <p>CELULAR: 0983133787</p>
+        <p>AÑO LECTIVO: 2025-2026</p>
+    </footer>
+    
+    <div id="modal" style="display:none;position:fixed;z-index:9999;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.7);justify-content:center;align-items:center;">
+        <img src="" id="modal-img" style="max-width:90vw;max-height:80vh;border-radius:15px;border:4px solid #f7b2d9;">
+    </div>
+    
+    <script>
+    // Cambiar fondo
+    const fondos = [
+        'linear-gradient(135deg, #f7b2d9 70%, #8ecae6 100%)',
+        'linear-gradient(135deg, #8ecae6 70%, #f7b2d9 100%)',
+        '#f7b2d9', '#8ecae6', '#fff'
+    ];
+    let fondoIdx = 0;
+    document.getElementById('fondoBtn').onclick = function(){
+        fondoIdx = (fondoIdx+1) % fondos.length;
+        document.body.style.background = fondos[fondoIdx];
+    };
+
+    // Modal de imágenes
+    document.querySelectorAll('.imagenes img,.section_galeria img,.imgseries img,.comida img,.artistas img,.peliculas img').forEach(img=>{
+        img.style.cursor = "pointer";
+        img.addEventListener('click', function(){
+            document.getElementById('modal-img').src = this.src;
+            document.getElementById('modal').style.display = 'flex';
+        });
+    });
+    document.getElementById('modal').onclick = function(){
+        this.style.display = 'none';
+    }
+
+    // Mostrar/ocultar secciones
+    document.querySelectorAll('.toggleBtn').forEach(btn=>{
+        btn.addEventListener('click',function(){
+            let sec = btn.parentNode;
+            let contents = Array.from(sec.children).filter(child => 
+                !child.classList.contains('titulo') && child !== btn
+            );
+            contents.forEach(div=>{
+                div.style.display = (div.style.display=='none') ? '' : 'none';
+            });
+        });
+    });
+
+    // Fade-in delay
+    window.addEventListener('DOMContentLoaded',()=>{
+        document.querySelectorAll('.fade-in').forEach((el,i)=>{
+            el.style.animationDelay = (i*0.11) + "s";
+        });
+    });
+    </script>
+</body>
+</html>

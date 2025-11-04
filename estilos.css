@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fdf6fa;
+}
+
+.titulo {
+    color: #bc4ba2;
+    text-align: center;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.header {
+    background-color: #8ecae6;
+    color: #fff;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 1px 10px #82b8caa0;
+}
+
+.nav {
+    background-color: #f7b2d9;
+    color: #bc4ba2;
+    padding: 18px 0;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.barra {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.menu {
+    display: inline-block;
+    margin: 0 18px;
+}
+
+.menu a {
+    color: #bc4ba2;
+    background: transparent;
+    border-radius: 7px;
+    text-decoration: none;
+    padding: 6px 16px;
+    transition: background 0.3s, color 0.3s;
+    font-size: 16px;
+    border: 2px solid #f7b2d9;
+}
+.menu a:hover {
+    background: #8ecae6;
+    color: #fff;
+    border: 2px solid #8ecae6;
+}
+
+.somi {
+    background: linear-gradient(135deg, #f7b2d9 70%, #8ecae6 100%);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    padding: 32px 10px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1050px;
+    box-shadow: 0 6px 24px #bd6dbda2;
+}
+
+.section_left {
+    flex: 2;
+    padding-left: 22px;
+    color: #fff;
+    text-align: left;
+}
+
+.section_right {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+}
+
+.section_right img {
+    width: 100%;
+    max-width: 270px;
+    height: auto;
+    border-radius: 15px;
+    border: 4px solid #8ecae6;
+    box-shadow: 0 8px 30px #49464980;
+}
+
+.inte {
+    background: linear-gradient(120deg, #8ecae6 55%, #f7b2d9 100%);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    border-radius: 12px;
+    padding: 30px 10px;
+    margin: 32px auto;
+    gap: 34px;
+    width: 90%;
+    max-width: 1100px;
+    box-shadow: 0 6px 24px #8ecae670;
+}  
+
+.section_intereses {
+    flex: 1;
+    text-align: left;
+    border-radius: 17px;
+    color: #bc4ba2;
+    padding: 16px;
+    background: #fff;
+    border: 2px solid #8ecae6;
+}
+
+.section_intereses ul {
+    margin-left: 20px;
+    font-size: 17px;
+}
+
+.section_galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    flex: 1;
+}
+
+.section_galeria img  {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid #f7b2d9;
+    box-shadow: 0 1px 8px #f7b2d966;
+}
+
+.series {
+    background: linear-gradient(120deg, #f7b2d9 85%, #8ecae6 100%);
+    color: #bc4ba2;
+    padding: 30px 12px 15px 12px;
+    text-align: center;
+    margin: 32px auto;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 13px;
+    box-shadow: 0 6px 24px #bd6dbd44;
+}
+
+.imgseries {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.imgseries img{
+    width: 170px;
+    min-width: 120px;
+    max-width: 210px;
+    height: 120px;
+    border-radius: 0.9em;
+    object-fit: cover;  
+    border: 3px solid #8ecae6;
+    box-shadow: 0 1px 8px #0d12141c;
+}
+
+.historia-pilotos, .f1-pilotos, .comida, .artistas, .peliculas, .amigos {
+    background: linear-gradient(120deg, #8ecae6 78%, #f7b2d9 100%);
+    margin: 30px auto;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 2px 18px #8ecae631;
+    padding: 25px 16px 16px 16px;
+    color: #8e3586;
+    border-left: 8px solid #bc4ba2;
+    border-bottom: 2px solid #f7b2d9;
+}
+
+.comida ul, .artistas ul, .peliculas ul, .f1-pilotos ul{
+    margin-left: 40px;
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.comida img, .artistas img, .peliculas img {
+    width: 145px;
+    margin: 7px 15px 9px 0;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 3px solid #f7b2d9;
+    box-shadow: 0 1px 8px #282b1b11;
+}
+
+.musica{
+    text-align: center;
+    background: linear-gradient(135deg, #f7b2d9 80%, #8ecae6 100%);
+    border-radius: 12px;
+    margin: 32px auto;
+    width: 90%;
+    max-width: 1100px;
+    padding-bottom: 30px;
+    box-shadow: 0 6px 24px #bc4ba250;
+}
+
+.musica iframe{
+    background-color: #8ecae6;
+    width:90%;
+    max-width:500px;
+    height:340px;
+    margin: 18px auto 10px auto;
+    border-radius: 19px;
+    border: 4px solid #f7b2d9;
+    box-shadow: 0 4px 14px #1d171b54;
+    display: block;
+}
+
+.gal {
+    background: linear-gradient(120deg, #8ecae6 75%, #f7b2d9 100%);
+    color: #bc4ba2;
+    padding: 24px;
+    text-align: center;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 10px;
+    box-shadow: 0 6px 24px #8ecae650;
+}
+
+.imagenes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.imagenes img {
+    width: calc(30% - 10px);
+    min-width: 120px;
+    max-width: 220px;
+    height: 170px;
+    border-radius: 1em;
+    object-fit: cover;
+    border: 4px solid #f7b2d9;
+    box-shadow: 0 1px 8px #23232822;
+}
+
+.con  {
+    background-color: #f7b2d9;
+    color: #bc4ba2;
+    padding: 14px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 0 0 8px 8px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    box-shadow: 0 4px 6px #f7b2d980;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .somi, .inte, .series, .gal, .historia-pilotos, .f1-pilotos, .comida, .artistas, .peliculas, .amigos, .musica {
+        flex-direction: column;
+        padding: 16px 3px;
+        max-width: 98vw;
+    }
+    .section_right img, .section_galeria img, .imgseries img, .imagenes img, .comida img, .artistas img, .peliculas img {
+        max-width: 97vw;
+        width: 100%;
+        margin: 5px 0;
+    }
+    .imgseries, .imagenes {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+    .barra {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu {
+        margin: 6px 0;
+    }
+    .titulo {
+        font-size: 19px;
+    }
+}

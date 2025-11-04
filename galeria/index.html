@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página personal - Samia Cabascango</title>
+  
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!--
+    Coloca tus imágenes en la carpeta images/ con estos nombres o ajusta los src:
+      images/yo.jpeg
+      images/1.jpeg
+      images/momito.jpeg
+      images/gato.jpeg
+      images/f1.jpg
+      images/imagen-documental.jpg
+      images/peli3.webp
+      images/girls.webp
+  -->
+
+  <header class="hero" role="banner">
+    <div class="hero-inner">
+      <div class="brand">
+        <h1 class="brand-title">Samia Cabascango</h1>
+        <p class="brand-sub">Programación de Software — Pasión por la Fórmula 1 y la música</p>
+      </div>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Navegación principal">
+        <ul class="barra">
+          <li><a href="#sobremi">Sobre mí</a></li>
+          <li><a href="#intereses">Intereses</a></li>
+          <li><a href="#pilotos">Pilotos</a></li>
+          <li><a href="#musica">Música</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contactos">Contactos</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="hero-decor" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" class="site">
+    <section id="sobremi" class="card about" aria-labelledby="sobremi-title">
+      <div class="about-text">
+        <h2 id="sobremi-title">SOBRE MÍ</h2>
+        <p>
+          Hola, soy Samia Cabascango, tengo 18 años y estudio tercero de Bachillerato
+          en la especialidad de Programación de Software en la Unidad Educativa Cayambe.
+          Me encanta la Fórmula 1, escuchar música y podcasts, ver películas y pasar tiempo con mi gato Helios.
+        </p>
+      </div>
+      <div class="about-photo">
+        <img src="images/yo.jpeg" alt="Foto de Samia" class="profile">
+      </div>
+    </section>
+
+    <section id="intereses" class="card" aria-labelledby="intereses-title">
+      <h2 id="intereses-title">GUSTOS E INTERESES</h2>
+      <div class="grid-2">
+        <ul class="lista">
+          <li>Fórmula 1 y análisis de carrera</li>
+          <li>Escuchar podcasts técnicos y de cultura</li>
+          <li>Crear pequeños proyectos de programación</li>
+          <li>Ver películas y documentales</li>
+        </ul>
+        <div class="mini-gallery" aria-hidden="false">
+          <img src="images/f1.jpg" alt="Imagen Fórmula 1">
+          <img src="images/imagen-documental.jpg" alt="Documental">
+        </div>
+      </div>
+    </section>
+
+    <section id="pilotos" class="card" aria-labelledby="pilotos-title">
+      <h2 id="pilotos-title">PILOTOS Y CIRCUITOS FAVORITOS</h2>
+      <div class="pilotos-row" aria-live="polite">
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPP0uWuHsnXfd2mkRWQQhPtHEVSSl8ix-5OQ&s" alt="Piloto 1">
+          <figcaption>Piloto 1</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtcVPFrBRrg_CjbueBDa0Iw7gVVG-8Fi995w&s" alt="Piloto 2">
+          <figcaption>Piloto 2</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROW7osN9woL7zC-xGEpxaKWknbHsykcBBqig&s" alt="Piloto 3">
+          <figcaption>Piloto 3</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy3K54lMtMVo15avGIEHuY_K5BChnkTK6PSg&s" alt="Circuito 1">
+          <figcaption>Circuito 1</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="musica" class="card" aria-labelledby="musica-title">
+      <h2 id="musica-title">MÚSICA FAVORITA</h2>
+      <p class="muted">Reproduce tu playlist favorita: reemplaza el src del iframe por el embed de YouTube o Spotify que prefieras.</p>
+      <div class="embed-wrap">
+        <!-- Ejemplo: reemplaza por tu embed de Spotify o YouTube. -->
+        <iframe src="https://www.youtube.com/embed/3JZ_D3ELwOQ" title="Música" frameborder="0" allow="autoplay; encrypted-media; clipboard-write; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="galeria" class="card" aria-labelledby="galeria-title">
+      <h2 id="galeria-title">GALERÍA</h2>
+      <div class="gallery">
+        <img src="images/1.jpeg" alt="Foto 1" loading="lazy">
+        <img src="images/momito.jpeg" alt="Foto 2" loading="lazy">
+        <img src="images/gato.jpeg" alt="Gato Helios" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer id="contactos" class="footer" role="contentinfo" aria-labelledby="contactos-title">
+    <h3 id="contactos-title" class="sr-only">Contactos</h3>
+    <div class="footer-inner">
+      <div class="contact">
+        <p><strong>Apellidos:</strong> CABASCANGO CHICAIZA</p>
+        <p><strong>Nombres:</strong> SAMI CORINA</p>
+        <p><strong>Especialidad:</strong> Programación de Software</p>
+      </div>
+      <div class="contact">
+        <p><strong>Email:</strong> <a href="mailto:mia00ami@gmail.com">mia00ami@gmail.com</a></p>
+        <p><strong>Celular:</strong> 0983133787</p>
+        <p><strong>Año lectivo:</strong> 2025-2026</p>
+      </div>
+    </div>
+    <p class="copyright">© Samia Cabascango</p>
+  </footer>
+
+  <script>
+    // Menu toggle simple y accesible
+    const navToggle = document.getElementById('nav-toggle');
+    const mainNav = document.getElementById('main-nav');
+
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      mainNav.classList.toggle('open');
+    });
+
+    // Cierra el menú al navegar (útil en móviles)
+    document.querySelectorAll('#main-nav a').forEach(a => {
+      a.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
